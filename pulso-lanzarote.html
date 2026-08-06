@@ -7,7 +7,8 @@
     <meta name="description" content="Pulso Lanzarote, guía viva de eventos creada por Manuel Rodríguez Sutil." />
     <title>Pulso Lanzarote — Manuel Rodríguez Sutil</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <script>try{const theme=localStorage.getItem("portfolio-theme");if(theme==="light"||theme==="dark")document.documentElement.dataset.theme=theme}catch{}</script>
+    <script>try{const theme=localStorage.getItem("portfolio-theme");if(theme==="light"||theme==="dark")document.documentElement.dataset.theme=theme}catch{}document.documentElement.classList.add("js")</script>
+    <link rel="preload" href="assets/fonts/fraunces-latin-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
   </head>
@@ -29,6 +30,13 @@
         <article><span data-i18n="f2Label">02 · Pipeline</span><h2 data-i18n="f2Title">Una agenda sin duplicados</h2><p data-i18n="f2Text">El sistema normaliza y cruza publicaciones para conservar un único evento. Gemma 3 clasifica el contenido y bge-m3 genera embeddings para búsqueda y ranking. Las reglas de fecha y diversidad completan la selección.</p></article>
         <article><span data-i18n="f3Label">03 · Producto</span><h2 data-i18n="f3Title">Web, Telegram y calendario</h2><p data-i18n="f3Text">La misma agenda alimenta la web pública, un bot de Telegram, un calendario iCalendar y el panel de operaciones. Pulso está en desarrollo activo y utiliza modelos locales, sin APIs de pago.</p></article>
       </section>
+      <a class="next-project" href="snake-ai.html" aria-label="Abrir el proyecto Snake AI" data-i18n-aria="openSnake">
+        <img src="assets/snake-placeholder.svg" alt="Ilustración de Snake AI" data-i18n-alt="snakeAlt" />
+        <span class="next-project-copy">
+          <small data-i18n="nextProject">Siguiente proyecto</small>
+          <strong>Snake AI</strong>
+        </span>
+      </a>
     </main>
   </body>
 </html>

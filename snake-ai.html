@@ -7,7 +7,8 @@
     <meta name="description" content="Snake AI, proyecto de aprendizaje por refuerzo de Manuel Rodríguez Sutil." />
     <title>Snake AI — Manuel Rodríguez Sutil</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <script>try{const theme=localStorage.getItem("portfolio-theme");if(theme==="light"||theme==="dark")document.documentElement.dataset.theme=theme}catch{}</script>
+    <script>try{const theme=localStorage.getItem("portfolio-theme");if(theme==="light"||theme==="dark")document.documentElement.dataset.theme=theme}catch{}document.documentElement.classList.add("js")</script>
+    <link rel="preload" href="assets/fonts/fraunces-latin-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
   </head>
@@ -29,6 +30,13 @@
         <article><span data-i18n="f2Label">02 · Diseño</span><h2 data-i18n="f2Title">Once señales, cuatro acciones</h2><p data-i18n="f2Text">El agente observa la dirección, la posición relativa de la comida y el peligro a ambos lados y al frente. Puede moverse en cuatro direcciones y recibe +1 al comer, -1 al chocar y 0 en el resto de pasos.</p></article>
         <article><span data-i18n="f3Label">03 · Reto</span><h2 data-i18n="f3Title">Conectar C con PyTorch</h2><p data-i18n="f3Text">La parte más exigente fue exponer el motor de C como una librería compartida y controlarlo desde Python. El entrenamiento usa replay memory, una red objetivo y exploración epsilon-greedy. El proyecto está terminado.</p></article>
       </section>
+      <a class="next-project next-deploy" href="deploykit.html" aria-label="Abrir el proyecto DeployKit" data-i18n-aria="openDeploy">
+        <img src="assets/deploykit-placeholder.svg" alt="Ilustración de DeployKit" data-i18n-alt="deployAlt" />
+        <span class="next-project-copy">
+          <small data-i18n="nextProject">Siguiente proyecto</small>
+          <strong>DeployKit</strong>
+        </span>
+      </a>
     </main>
   </body>
 </html>

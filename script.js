@@ -15,6 +15,10 @@ const translations = {
       snakeAlt: "Ilustración de Snake AI",
       deployAlt: "Ilustración de DeployKit",
       pulsoAlt: "Ilustración de Pulso Lanzarote",
+      nextProject: "Siguiente proyecto",
+      openSnake: "Abrir el proyecto Snake AI",
+      openDeploy: "Abrir el proyecto DeployKit",
+      openPulso: "Abrir el proyecto Pulso Lanzarote",
     },
     index: {
       _title: "Manuel Rodríguez Sutil — Datos y Desarrollo Web",
@@ -26,9 +30,6 @@ const translations = {
       skills: "Habilidades",
       contact: "Contacto",
       openAbout: "Abrir Sobre mí",
-      openSnake: "Abrir el proyecto Snake AI",
-      openDeploy: "Abrir el proyecto DeployKit",
-      openPulso: "Abrir el proyecto Pulso Lanzarote",
       openExperience: "Abrir Experiencia",
       openSkills: "Abrir Habilidades",
       openContact: "Abrir Contacto",
@@ -120,6 +121,10 @@ const translations = {
       snakeAlt: "Snake AI illustration",
       deployAlt: "DeployKit illustration",
       pulsoAlt: "Pulso Lanzarote illustration",
+      nextProject: "Next project",
+      openSnake: "Open the Snake AI project",
+      openDeploy: "Open the DeployKit project",
+      openPulso: "Open the Pulso Lanzarote project",
     },
     index: {
       _title: "Manuel Rodríguez Sutil — Data & Web Development",
@@ -131,9 +136,6 @@ const translations = {
       skills: "Skills",
       contact: "Contact",
       openAbout: "Open About me",
-      openSnake: "Open the Snake AI project",
-      openDeploy: "Open the DeployKit project",
-      openPulso: "Open the Pulso Lanzarote project",
       openExperience: "Open Experience",
       openSkills: "Open Skills",
       openContact: "Open Contact",
@@ -366,4 +368,38 @@ document.querySelectorAll(".collage-card, .sticker").forEach((card) => {
     card.style.removeProperty("--tilt-x");
     card.style.removeProperty("--tilt-y");
   });
+});
+
+const hero = document.querySelector(".hero");
+
+if (hero && !reduceMotion) {
+  hero.addEventListener("pointermove", (event) => {
+    if (event.pointerType === "touch") return;
+
+    const x = event.clientX / window.innerWidth - 0.5;
+    const y = event.clientY / window.innerHeight - 0.5;
+    hero.style.setProperty("--scene-x", `${x * -14}px`);
+    hero.style.setProperty("--scene-y", `${y * -10}px`);
+  });
+
+  hero.addEventListener("pointerleave", () => {
+    hero.style.removeProperty("--scene-x");
+    hero.style.removeProperty("--scene-y");
+  });
+}
+
+document.querySelectorAll("img").forEach((img) => {
+  const markLoaded = () => img.classList.add("is-loaded");
+
+  if (img.complete && img.naturalWidth > 0) {
+    markLoaded();
+  } else {
+    img.addEventListener("load", markLoaded, { once: true });
+  }
+});
+
+// Skip the entrance choreography when a cross-document view transition is
+// running so the new page's named elements are visible for the snapshot.
+window.addEventListener?.("pagereveal", (event) => {
+  if (event.viewTransition) document.documentElement.classList.add("vt-reveal");
 });

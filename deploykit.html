@@ -7,7 +7,8 @@
     <meta name="description" content="DeployKit, herramienta de despliegue multi-tenant de Manuel Rodríguez Sutil." />
     <title>DeployKit — Manuel Rodríguez Sutil</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <script>try{const theme=localStorage.getItem("portfolio-theme");if(theme==="light"||theme==="dark")document.documentElement.dataset.theme=theme}catch{}</script>
+    <script>try{const theme=localStorage.getItem("portfolio-theme");if(theme==="light"||theme==="dark")document.documentElement.dataset.theme=theme}catch{}document.documentElement.classList.add("js")</script>
+    <link rel="preload" href="assets/fonts/fraunces-latin-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
   </head>
@@ -29,6 +30,13 @@
         <article><span data-i18n="f2Label">02 · Garantías</span><h2 data-i18n="f2Title">Despliegues trazables</h2><p data-i18n="f2Text">Cada referencia se fija a un commit. El backend usa AWS SSM para evitar accesos SSH directos, guarda versiones inmutables, comprueba la salud del servicio y permite rollback. El historial y los bloqueos evitan despliegues simultáneos sobre la misma aplicación.</p></article>
         <article><span data-i18n="f3Label">03 · Interfaces</span><h2 data-i18n="f3Title">CLI para personas y agentes</h2><p data-i18n="f3Text">Elegí una CLI para facilitar la automatización y el uso desde agentes de IA. El dashboard web usa la misma lógica de orquestación. Un entorno Docker permite probar el flujo sin acceso a AWS.</p></article>
       </section>
+      <a class="next-project" href="pulso-lanzarote.html" aria-label="Abrir el proyecto Pulso Lanzarote" data-i18n-aria="openPulso">
+        <img src="assets/pulso-placeholder.svg" alt="Ilustración de Pulso Lanzarote" data-i18n-alt="pulsoAlt" />
+        <span class="next-project-copy">
+          <small data-i18n="nextProject">Siguiente proyecto</small>
+          <strong>Pulso Lanzarote</strong>
+        </span>
+      </a>
     </main>
   </body>
 </html>
