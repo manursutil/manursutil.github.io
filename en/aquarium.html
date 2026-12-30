@@ -1,0 +1,41 @@
+<!doctype html>
+<!-- Generado por src/build.py. Los textos se editan en src/content.py -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aquarium | Manuel Rodríguez Sutil</title>
+<meta name="description" content="Aquarium. A fish tank where the fish evolve. Manuel Rodríguez Sutil.">
+<meta property="og:title" content="Aquarium | Manuel Rodríguez Sutil">
+<meta property="og:description" content="Aquarium. A fish tank where the fish evolve. Manuel Rodríguez Sutil.">
+<meta property="og:url" content="https://manursutil.github.io/en/aquarium.html">
+<link rel="canonical" href="https://manursutil.github.io/en/aquarium.html">
+<link rel="alternate" hreflang="es" href="https://manursutil.github.io/aquarium.html">
+<link rel="alternate" hreflang="en" href="https://manursutil.github.io/en/aquarium.html">
+<link rel="icon" href="../assets/retro/computer-s.png" type="image/png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cutive+Mono&amp;family=Tinos:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+<script src="../script.js" defer></script>
+</head>
+<body>
+<div class="r"><div class="in">
+<nav class="lang" aria-label="Language"><a lang="es" hreflang="es" data-lang="es" href="../aquarium.html">Español</a><b lang="en" aria-current="true">English</b></nav>
+<nav class="nav" aria-label="Sections">
+<a href="../en/index.html"><img src="../assets/retro/desk.png" alt="" style="height:42px"><span>Lab</span></a>
+<a class="on" aria-current="true" href="../en/projects.html"><img src="../assets/retro/computer-s.png" alt="" style="height:54px"><span>Projects</span></a>
+<a href="../en/about.html"><img src="../assets/retro/portrait.png" alt="" style="height:54px"><span>About me</span></a>
+<a href="../en/experience.html"><img src="../assets/retro/cabinet-s.png" alt="" style="height:54px"><span>Experience</span></a>
+<a href="../en/skills.html"><img src="../assets/retro/books-s.png" alt="" style="height:38px"><span>Skills</span></a>
+<a href="../en/contact.html"><img src="../assets/retro/letter-s.png" alt="" style="height:36px"><span>Contact</span></a>
+</nav>
+<main class="paper">
+<p class="crumb"><a href="../en/projects.html">Projects</a> / Aquarium</p><h1>Aquarium</h1><p class="sub">A fish tank where the fish evolve</p><hr>
+<div class="row"><div><p>Each fish is born with its own size, speed, eyesight and behaviour. It looks for food, hunts other fish and, the better it does, the better its chances of having offspring. The offspring inherit those traits with small mutations.<sup>(1)</sup></p><div class="crt"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/retro/aquarium-still.png"><img src="../assets/retro/aquarium.webp" width="600" height="450" alt="Colourful fish looking for green food in a blue tank" loading="lazy"></picture></div></div><div class="n"><p><b>(1)</b> With the same seed and settings, the simulation repeats exactly. That lets me compare one experiment with another.</p><p><b>Built with</b><br>Go and Raylib<br>Python for the charts<br><a href="https://github.com/manursutil/Aquarium">Code on GitHub</a></p></div></div>
+<div class="row"><div><h2>The experiment</h2><p>I wanted to know what happens if moving, being large and seeing far cost the fish energy, and hunting gets harder too. I tried seven setups with ten seeds each, for 30 generations.<sup>(2)</sup></p><table class="num"><tr><th>Average</th><th>No costs</th><th>All combined</th></tr><tr><td>Fish alive, out of 50</td><td>45.75</td><td>32.52</td></tr><tr><td>Final size</td><td>28.24</td><td>26.97</td></tr><tr><td>Final top speed</td><td>65.29</td><td>59.72</td></tr></table></div><div class="n"><b>(2)</b> That’s 70 simulations and 2,100 generations. The <a href="https://github.com/manursutil/Aquarium/blob/main/docs/experiments/evolutionary-tradeoffs.md">full results</a> are in the repository.</div></div>
+<div class="row"><div><h2>The surprise</h2><p>When I charged them energy for moving and nothing else, the fish ended up faster in nine of the ten comparisons. I think hunger explains it: they burn more, so they go after food harder.<sup>(3)</sup></p></div><div class="n"><b>(3)</b> This is a hypothesis. Ten seeds aren’t enough for me to claim stable strategies.</div></div>
+<hr><div class="foot"><p>Next: <a href="../en/snake-ai.html">Snake AI</a></p><p><a href="../en/index.html">Back to the lab</a></p></div>
+</main>
+</div></div>
+</body>
+</html>

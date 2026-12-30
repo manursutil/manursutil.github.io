@@ -1,42 +1,45 @@
 <!doctype html>
+<!-- Generado por src/build.py. Los textos se editan en src/content.py -->
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="DeployKit, herramienta de despliegue multi-tenant de Manuel Rodríguez Sutil." />
-    <title>DeployKit — Manuel Rodríguez Sutil</title>
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <script>try{const theme=localStorage.getItem("portfolio-theme");if(theme==="light"||theme==="dark")document.documentElement.dataset.theme=theme}catch{}document.documentElement.classList.add("js")</script>
-    <link rel="preload" href="assets/fonts/fraunces-latin-normal.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="style.css" />
-    <script src="script.js" defer></script>
-  </head>
-  <body class="detail-page project-page" data-page="deploy">
-    <a class="back-link" href="index.html" data-i18n="back">Volver</a>
-    <main class="detail-main">
-      <section class="project-detail-hero">
-        <div class="detail-media"><img src="assets/deploykit-placeholder.svg" alt="Ilustración de DeployKit" data-i18n-alt="deployAlt" /></div>
-        <div class="project-detail-copy">
-          <p class="detail-kicker" data-i18n="kicker">DevOps · Automatización</p>
-          <h1 class="detail-title">DeployKit</h1>
-          <p data-i18n="description">Creé DeployKit a partir de una necesidad de trabajo y lo convertí en una herramienta modular. Gestiona despliegues independientes de frontend y backend por tenant sobre infraestructura AWS existente.</p>
-          <ul class="tag-list" aria-label="Tecnologías" data-i18n-aria="technologies"><li>TypeScript</li><li>AWS</li><li>Docker</li><li>Node.js</li></ul>
-          <a class="primary-link" href="https://github.com/manursutil/DeployKit" target="_blank" rel="noreferrer" data-i18n="repository">Ver repositorio ↗</a>
-        </div>
-      </section>
-      <section class="facts-grid" aria-label="Claves del proyecto" data-i18n-aria="projectFacts">
-        <article><span data-i18n="f1Label">01 · Origen</span><h2 data-i18n="f1Title">De necesidad interna a herramienta adaptable</h2><p data-i18n="f1Text">Desarrollé el proyecto en solitario a partir del despliegue de una aplicación para una empresa. Separé la lógica específica y amplié la configuración para aplicarla a otros proyectos multi-tenant.</p></article>
-        <article><span data-i18n="f2Label">02 · Garantías</span><h2 data-i18n="f2Title">Despliegues trazables</h2><p data-i18n="f2Text">Cada referencia se fija a un commit. El backend usa AWS SSM para evitar accesos SSH directos, guarda versiones inmutables, comprueba la salud del servicio y permite rollback. El historial y los bloqueos evitan despliegues simultáneos sobre la misma aplicación.</p></article>
-        <article><span data-i18n="f3Label">03 · Interfaces</span><h2 data-i18n="f3Title">CLI para personas y agentes</h2><p data-i18n="f3Text">Elegí una CLI para facilitar la automatización y el uso desde agentes de IA. El dashboard web usa la misma lógica de orquestación. Un entorno Docker permite probar el flujo sin acceso a AWS.</p></article>
-      </section>
-      <a class="next-project" href="pulso-lanzarote.html" aria-label="Abrir el proyecto Pulso Lanzarote" data-i18n-aria="openPulso">
-        <img src="assets/pulso-placeholder.svg" alt="Ilustración de Pulso Lanzarote" data-i18n-alt="pulsoAlt" />
-        <span class="next-project-copy">
-          <small data-i18n="nextProject">Siguiente proyecto</small>
-          <strong>Pulso Lanzarote</strong>
-        </span>
-      </a>
-    </main>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeployKit | Manuel Rodríguez Sutil</title>
+<meta name="description" content="DeployKit. Despliegues en AWS, cliente por cliente. Manuel Rodríguez Sutil.">
+<meta property="og:title" content="DeployKit | Manuel Rodríguez Sutil">
+<meta property="og:description" content="DeployKit. Despliegues en AWS, cliente por cliente. Manuel Rodríguez Sutil.">
+<meta property="og:url" content="https://manursutil.github.io/deploykit.html">
+<link rel="canonical" href="https://manursutil.github.io/deploykit.html">
+<link rel="alternate" hreflang="es" href="https://manursutil.github.io/deploykit.html">
+<link rel="alternate" hreflang="en" href="https://manursutil.github.io/en/deploykit.html">
+<link rel="icon" href="assets/retro/computer-s.png" type="image/png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cutive+Mono&amp;family=Tinos:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="r"><div class="in">
+<nav class="lang" aria-label="Idioma"><b lang="es" aria-current="true">Español</b><a lang="en" hreflang="en" data-lang="en" href="en/deploykit.html">English</a></nav>
+<nav class="nav" aria-label="Secciones">
+<a href="index.html"><img src="assets/retro/desk.png" alt="" style="height:42px"><span>Laboratorio</span></a>
+<a class="on" aria-current="true" href="proyectos.html"><img src="assets/retro/computer-s.png" alt="" style="height:54px"><span>Proyectos</span></a>
+<a href="sobre-mi.html"><img src="assets/retro/portrait.png" alt="" style="height:54px"><span>Sobre mí</span></a>
+<a href="experiencia.html"><img src="assets/retro/cabinet-s.png" alt="" style="height:54px"><span>Experiencia</span></a>
+<a href="habilidades.html"><img src="assets/retro/books-s.png" alt="" style="height:38px"><span>Habilidades</span></a>
+<a href="contacto.html"><img src="assets/retro/letter-s.png" alt="" style="height:36px"><span>Contacto</span></a>
+</nav>
+<main class="paper">
+<p class="crumb"><a href="proyectos.html">Proyectos</a> / DeployKit</p><h1>DeployKit</h1><p class="sub">Despliegues en AWS, cliente por cliente</p><hr>
+<div class="row"><div><p>En el trabajo teníamos que desplegar una misma aplicación para varios clientes, sin copiar el repositorio ni montar una infraestructura para cada uno. Hice DeployKit por mi cuenta para resolverlo, y hoy lo uso en despliegues reales.</p><div class="crt"><pre>$ <b>deploykit tenants list --env staging</b>
+$ <b>deploykit deploy backend --tenant client1 \
+    --env staging --ref main</b>
+$ <b>deploykit status --tenant client1 \
+    --env staging</b></pre></div></div><div class="n"><b>Hecho con</b><br>TypeScript y Node.js<br>AWS: EC2, S3 y SSM<br>Docker para las simulaciones<br><a href="https://github.com/manursutil/DeployKit">Código en GitHub</a></div></div>
+<div class="row"><div><h2>Qué pasa en un despliegue</h2><ol><li>Convierte la rama o etiqueta en un commit concreto. En producción solo acepta etiquetas o commits, porque una rama puede cambiar.</li><li>Bloquea la aplicación de ese cliente para que dos personas no desplieguen a la vez.</li><li>Guarda el backend en una carpeta nueva y reinicia los procesos de ese cliente. El frontend va a su propio bucket de S3.</li><li>Comprueba que la aplicación responde y apunta el despliegue en el historial. Si algo falla, puedo volver a una versión anterior.</li></ol></div></div>
+<div class="row"><div><h2>Algunas decisiones</h2><p>Ejecuta los comandos en los servidores con AWS SSM, así que no hay que repartir claves SSH. En la configuración guardo el nombre de cada secreto, y el servidor lee su valor.</p><p>También hice un modo de simulación con Docker. Puedes probar el proceso completo en tu ordenador sin una cuenta de AWS.</p></div><div class="n">Se maneja desde la terminal, y eso permite usarlo en scripts o con agentes de IA. También tiene un panel web.</div></div>
+<hr><div class="foot"><p>Siguiente: <a href="pulso-lanzarote.html">Pulso Lanzarote</a></p><p><a href="index.html">Volver al laboratorio</a></p></div>
+</main>
+</div></div>
+</body>
 </html>

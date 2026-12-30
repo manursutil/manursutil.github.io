@@ -1,0 +1,42 @@
+<!doctype html>
+<!-- Generado por src/build.py. Los textos se editan en src/content.py -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulso Lanzarote | Manuel Rodríguez Sutil</title>
+<meta name="description" content="Pulso Lanzarote. The island’s events in one guide. Manuel Rodríguez Sutil.">
+<meta property="og:title" content="Pulso Lanzarote | Manuel Rodríguez Sutil">
+<meta property="og:description" content="Pulso Lanzarote. The island’s events in one guide. Manuel Rodríguez Sutil.">
+<meta property="og:url" content="https://manursutil.github.io/en/pulso-lanzarote.html">
+<link rel="canonical" href="https://manursutil.github.io/en/pulso-lanzarote.html">
+<link rel="alternate" hreflang="es" href="https://manursutil.github.io/pulso-lanzarote.html">
+<link rel="alternate" hreflang="en" href="https://manursutil.github.io/en/pulso-lanzarote.html">
+<link rel="icon" href="../assets/retro/computer-s.png" type="image/png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cutive+Mono&amp;family=Tinos:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+<script src="../script.js" defer></script>
+</head>
+<body>
+<div class="r"><div class="in">
+<nav class="lang" aria-label="Language"><a lang="es" hreflang="es" data-lang="es" href="../pulso-lanzarote.html">Español</a><b lang="en" aria-current="true">English</b></nav>
+<nav class="nav" aria-label="Sections">
+<a href="../en/index.html"><img src="../assets/retro/desk.png" alt="" style="height:42px"><span>Lab</span></a>
+<a class="on" aria-current="true" href="../en/projects.html"><img src="../assets/retro/computer-s.png" alt="" style="height:54px"><span>Projects</span></a>
+<a href="../en/about.html"><img src="../assets/retro/portrait.png" alt="" style="height:54px"><span>About me</span></a>
+<a href="../en/experience.html"><img src="../assets/retro/cabinet-s.png" alt="" style="height:54px"><span>Experience</span></a>
+<a href="../en/skills.html"><img src="../assets/retro/books-s.png" alt="" style="height:38px"><span>Skills</span></a>
+<a href="../en/contact.html"><img src="../assets/retro/letter-s.png" alt="" style="height:36px"><span>Contact</span></a>
+</nav>
+<main class="paper">
+<div class="t"><div><p class="crumb"><a href="../en/projects.html">Projects</a> / Pulso Lanzarote</p><h1>Pulso Lanzarote</h1><p class="sub">The island’s events in one guide</p></div><img src="../assets/retro/window.png" width="182" height="210" alt=""></div><hr>
+<div class="row"><div><p>In Lanzarote you find each event on a different site: the island council’s, a town hall’s, a culture calendar. To plan a Saturday you had to check several. Pulso reads nine of those sites and puts the events in one guide.</p></div><div class="n"><b>Built with</b><br>Python, FastAPI, HTMX, SQLite and Ollama<br><a href="https://github.com/manursutil/PulsoLanzarote">Code on GitHub</a></div></div>
+<div class="row"><div><h2>How it works</h2><ol><li>I wrote a scraper for each site. They all return events in the same format.</li><li>The system normalises dates and places, then compares events to keep one when several sites publish the same thing.</li><li>The <code>gemma3:4b</code> model gives each event a category. I use <code>bge-m3</code> to create the embeddings for search and ranking.<sup>(1)</sup></li><li>A set of date and variety rules picks the events to highlight.</li></ol></div><div class="n"><b>(1)</b> Both models run on my computer with Ollama, so I don’t pay for each event I categorise.</div></div>
+<div class="row"><div><h2>Where you see it</h2><p>On the website you can search by topic, date and town. The Telegram bot sends a daily summary, and there’s an <code>.ics</code> calendar to import the guide into other apps.</p></div></div>
+<div class="row"><div><h2>Current state</h2><p>It runs from start to finish on my computer and I’m still working on it. Before I open it to the public I need to add backups, improve the authentication and monitor the scrapers for failures.</p></div><div class="n">It has automated tests for the scrapers, the duplicates and the ranking.</div></div>
+<hr><div class="foot"><p>Next: <a href="../en/aquarium.html">Aquarium</a></p><p><a href="../en/index.html">Back to the lab</a></p></div>
+</main>
+</div></div>
+</body>
+</html>

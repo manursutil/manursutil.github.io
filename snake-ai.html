@@ -1,42 +1,42 @@
 <!doctype html>
+<!-- Generado por src/build.py. Los textos se editan en src/content.py -->
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="Snake AI, proyecto de aprendizaje por refuerzo de Manuel Rodríguez Sutil." />
-    <title>Snake AI — Manuel Rodríguez Sutil</title>
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <script>try{const theme=localStorage.getItem("portfolio-theme");if(theme==="light"||theme==="dark")document.documentElement.dataset.theme=theme}catch{}document.documentElement.classList.add("js")</script>
-    <link rel="preload" href="assets/fonts/fraunces-latin-normal.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="style.css" />
-    <script src="script.js" defer></script>
-  </head>
-  <body class="detail-page project-page" data-page="snake">
-    <a class="back-link" href="index.html" data-i18n="back">Volver</a>
-    <main class="detail-main">
-      <section class="project-detail-hero">
-        <div class="detail-media"><img src="assets/snake-placeholder.svg" alt="Ilustración de Snake AI" data-i18n-alt="snakeAlt" /></div>
-        <div class="project-detail-copy">
-          <p class="detail-kicker" data-i18n="kicker">Aprendizaje por refuerzo</p>
-          <h1 class="detail-title">Snake AI</h1>
-          <p data-i18n="description">Construí este agente después de preguntarme cómo se programaban los bots de los juegos. El proyecto une un motor de Snake en C con un agente DQN desarrollado en Python y PyTorch.</p>
-          <ul class="tag-list" aria-label="Tecnologías" data-i18n-aria="technologies"><li>Python</li><li>C</li><li>PyTorch</li><li>raylib</li></ul>
-          <a class="primary-link" href="https://github.com/manursutil/SnakeAI" target="_blank" rel="noreferrer" data-i18n="repository">Ver repositorio ↗</a>
-        </div>
-      </section>
-      <section class="facts-grid" aria-label="Claves del proyecto" data-i18n-aria="projectFacts">
-        <article><span data-i18n="f1Label">01 · Origen</span><h2 data-i18n="f1Title">Un proyecto personal</h2><p data-i18n="f1Text">La idea surgió mientras jugaba y desarrollé el proyecto en solitario. Quería entender el ciclo completo: crear el entorno, representar cada estado, entrenar al agente y verlo jugar con el modelo aprendido.</p></article>
-        <article><span data-i18n="f2Label">02 · Diseño</span><h2 data-i18n="f2Title">Once señales, cuatro acciones</h2><p data-i18n="f2Text">El agente observa la dirección, la posición relativa de la comida y el peligro a ambos lados y al frente. Puede moverse en cuatro direcciones y recibe +1 al comer, -1 al chocar y 0 en el resto de pasos.</p></article>
-        <article><span data-i18n="f3Label">03 · Reto</span><h2 data-i18n="f3Title">Conectar C con PyTorch</h2><p data-i18n="f3Text">La parte más exigente fue exponer el motor de C como una librería compartida y controlarlo desde Python. El entrenamiento usa replay memory, una red objetivo y exploración epsilon-greedy. El proyecto está terminado.</p></article>
-      </section>
-      <a class="next-project next-deploy" href="deploykit.html" aria-label="Abrir el proyecto DeployKit" data-i18n-aria="openDeploy">
-        <img src="assets/deploykit-placeholder.svg" alt="Ilustración de DeployKit" data-i18n-alt="deployAlt" />
-        <span class="next-project-copy">
-          <small data-i18n="nextProject">Siguiente proyecto</small>
-          <strong>DeployKit</strong>
-        </span>
-      </a>
-    </main>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snake AI | Manuel Rodríguez Sutil</title>
+<meta name="description" content="Snake AI. Una IA que aprende a jugar al Snake. Manuel Rodríguez Sutil.">
+<meta property="og:title" content="Snake AI | Manuel Rodríguez Sutil">
+<meta property="og:description" content="Snake AI. Una IA que aprende a jugar al Snake. Manuel Rodríguez Sutil.">
+<meta property="og:url" content="https://manursutil.github.io/snake-ai.html">
+<link rel="canonical" href="https://manursutil.github.io/snake-ai.html">
+<link rel="alternate" hreflang="es" href="https://manursutil.github.io/snake-ai.html">
+<link rel="alternate" hreflang="en" href="https://manursutil.github.io/en/snake-ai.html">
+<link rel="icon" href="assets/retro/computer-s.png" type="image/png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cutive+Mono&amp;family=Tinos:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="r"><div class="in">
+<nav class="lang" aria-label="Idioma"><b lang="es" aria-current="true">Español</b><a lang="en" hreflang="en" data-lang="en" href="en/snake-ai.html">English</a></nav>
+<nav class="nav" aria-label="Secciones">
+<a href="index.html"><img src="assets/retro/desk.png" alt="" style="height:42px"><span>Laboratorio</span></a>
+<a class="on" aria-current="true" href="proyectos.html"><img src="assets/retro/computer-s.png" alt="" style="height:54px"><span>Proyectos</span></a>
+<a href="sobre-mi.html"><img src="assets/retro/portrait.png" alt="" style="height:54px"><span>Sobre mí</span></a>
+<a href="experiencia.html"><img src="assets/retro/cabinet-s.png" alt="" style="height:54px"><span>Experiencia</span></a>
+<a href="habilidades.html"><img src="assets/retro/books-s.png" alt="" style="height:38px"><span>Habilidades</span></a>
+<a href="contacto.html"><img src="assets/retro/letter-s.png" alt="" style="height:36px"><span>Contacto</span></a>
+</nav>
+<main class="paper">
+<p class="crumb"><a href="proyectos.html">Proyectos</a> / Snake AI</p><h1>Snake AI</h1><p class="sub">Una IA que aprende a jugar al Snake</p><hr>
+<div class="row"><div><p>Mientras jugaba me pregunté cómo se programan los bots de los juegos, así que hice uno. Escribí el Snake en C y un agente en Python con PyTorch. El agente empieza moviéndose casi al azar y aprende a lo largo de 750 partidas.</p><div class="crt"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/retro/snake-still.png"><img src="assets/retro/snake.webp" width="911" height="647" alt="El agente juega una partida de Snake" loading="lazy"></picture></div></div><div class="n"><b>Hecho con</b><br>C y raylib para el juego<br>Python y PyTorch para el agente<br><a href="https://github.com/manursutil/SnakeAI">Código en GitHub</a></div></div>
+<div class="row"><div><h2>Qué ve el agente</h2><p>En cada paso recibe once datos: hacia dónde va, dónde está la comida y si hay peligro delante o a los lados. Con eso elige una de cuatro direcciones. Gana un punto al comer y pierde uno al chocar.</p></div></div>
+<div class="row"><div><h2>Unir C y Python</h2><p>Fue lo más difícil. Compilé el motor del juego como una librería compartida, y desde Python avanzo la partida y leo su estado. Eso me obligó a describir en Python las mismas estructuras de datos que había definido en C, campo por campo.</p></div></div>
+<div class="row"><div><h2>El entrenamiento</h2><p>Es un DQN, una red neuronal que estima cuánto vale cada movimiento. Guarda hasta 100.000 jugadas y practica con muestras al azar de esa memoria.<sup>(1)</sup> Una segunda copia de la red cambia más despacio y da estabilidad al aprendizaje.</p></div><div class="n"><b>(1)</b> En la jerga: replay memory, red objetivo y exploración epsilon-greedy.</div></div>
+<hr><div class="foot"><p>Siguiente: <a href="portside.html">Portside</a></p><p><a href="index.html">Volver al laboratorio</a></p></div>
+</main>
+</div></div>
+</body>
 </html>

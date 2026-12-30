@@ -1,0 +1,41 @@
+<!doctype html>
+<!-- Generado por src/build.py. Los textos se editan en src/content.py -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aquarium | Manuel Rodríguez Sutil</title>
+<meta name="description" content="Aquarium. Un acuario en el que los peces evolucionan. Manuel Rodríguez Sutil.">
+<meta property="og:title" content="Aquarium | Manuel Rodríguez Sutil">
+<meta property="og:description" content="Aquarium. Un acuario en el que los peces evolucionan. Manuel Rodríguez Sutil.">
+<meta property="og:url" content="https://manursutil.github.io/aquarium.html">
+<link rel="canonical" href="https://manursutil.github.io/aquarium.html">
+<link rel="alternate" hreflang="es" href="https://manursutil.github.io/aquarium.html">
+<link rel="alternate" hreflang="en" href="https://manursutil.github.io/en/aquarium.html">
+<link rel="icon" href="assets/retro/computer-s.png" type="image/png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cutive+Mono&amp;family=Tinos:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="r"><div class="in">
+<nav class="lang" aria-label="Idioma"><b lang="es" aria-current="true">Español</b><a lang="en" hreflang="en" data-lang="en" href="en/aquarium.html">English</a></nav>
+<nav class="nav" aria-label="Secciones">
+<a href="index.html"><img src="assets/retro/desk.png" alt="" style="height:42px"><span>Laboratorio</span></a>
+<a class="on" aria-current="true" href="proyectos.html"><img src="assets/retro/computer-s.png" alt="" style="height:54px"><span>Proyectos</span></a>
+<a href="sobre-mi.html"><img src="assets/retro/portrait.png" alt="" style="height:54px"><span>Sobre mí</span></a>
+<a href="experiencia.html"><img src="assets/retro/cabinet-s.png" alt="" style="height:54px"><span>Experiencia</span></a>
+<a href="habilidades.html"><img src="assets/retro/books-s.png" alt="" style="height:38px"><span>Habilidades</span></a>
+<a href="contacto.html"><img src="assets/retro/letter-s.png" alt="" style="height:36px"><span>Contacto</span></a>
+</nav>
+<main class="paper">
+<p class="crumb"><a href="proyectos.html">Proyectos</a> / Aquarium</p><h1>Aquarium</h1><p class="sub">Un acuario en el que los peces evolucionan</p><hr>
+<div class="row"><div><p>Cada pez nace con su tamaño, su velocidad, su vista y su forma de comportarse. Busca comida, caza a otros y, cuanto mejor le va, más opciones tiene de dejar crías. Las crías heredan esos rasgos con pequeñas mutaciones.<sup>(1)</sup></p><div class="crt"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/retro/aquarium-still.png"><img src="assets/retro/aquarium.webp" width="600" height="450" alt="Peces de colores buscan comida verde en un acuario azul" loading="lazy"></picture></div></div><div class="n"><p><b>(1)</b> Con la misma semilla y la misma configuración, la simulación se repite igual. Gracias a eso puedo comparar un experimento con otro.</p><p><b>Hecho con</b><br>Go y Raylib<br>Python para las gráficas<br><a href="https://github.com/manursutil/Aquarium">Código en GitHub</a></p></div></div>
+<div class="row"><div><h2>El experimento</h2><p>Quería saber qué pasa si a los peces les cuesta energía moverse, ser grandes y ver lejos, y además cazar es más difícil. Probé siete configuraciones con diez semillas cada una, durante 30 generaciones.<sup>(2)</sup></p><table class="num"><tr><th>Media</th><th>Sin costes</th><th>Todo junto</th></tr><tr><td>Peces vivos, de 50</td><td>45,75</td><td>32,52</td></tr><tr><td>Tamaño final</td><td>28,24</td><td>26,97</td></tr><tr><td>Velocidad máxima final</td><td>65,29</td><td>59,72</td></tr></table></div><div class="n"><b>(2)</b> Son 70 simulaciones y 2.100 generaciones. Los <a href="https://github.com/manursutil/Aquarium/blob/main/docs/experiments/evolutionary-tradeoffs.md">resultados completos</a> están en el repositorio.</div></div>
+<div class="row"><div><h2>Lo que no esperaba</h2><p>Cuando solo les cobraba energía por moverse, los peces acabaron siendo más rápidos en nueve de las diez comparaciones. Creo que es por el hambre: gastan más, así que van con más fuerza a por la comida.<sup>(3)</sup></p></div><div class="n"><b>(3)</b> Es una hipótesis. Con diez semillas no puedo asegurar que haya estrategias estables.</div></div>
+<hr><div class="foot"><p>Siguiente: <a href="snake-ai.html">Snake AI</a></p><p><a href="index.html">Volver al laboratorio</a></p></div>
+</main>
+</div></div>
+</body>
+</html>

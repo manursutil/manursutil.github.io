@@ -1,0 +1,49 @@
+<!doctype html>
+<!-- Generado por src/build.py. Los textos se editan en src/content.py -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portside | Manuel Rodríguez Sutil</title>
+<meta name="description" content="Portside. A terminal chat written in C. Manuel Rodríguez Sutil.">
+<meta property="og:title" content="Portside | Manuel Rodríguez Sutil">
+<meta property="og:description" content="Portside. A terminal chat written in C. Manuel Rodríguez Sutil.">
+<meta property="og:url" content="https://manursutil.github.io/en/portside.html">
+<link rel="canonical" href="https://manursutil.github.io/en/portside.html">
+<link rel="alternate" hreflang="es" href="https://manursutil.github.io/portside.html">
+<link rel="alternate" hreflang="en" href="https://manursutil.github.io/en/portside.html">
+<link rel="icon" href="../assets/retro/computer-s.png" type="image/png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cutive+Mono&amp;family=Tinos:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+<script src="../script.js" defer></script>
+</head>
+<body>
+<div class="r"><div class="in">
+<nav class="lang" aria-label="Language"><a lang="es" hreflang="es" data-lang="es" href="../portside.html">Español</a><b lang="en" aria-current="true">English</b></nav>
+<nav class="nav" aria-label="Sections">
+<a href="../en/index.html"><img src="../assets/retro/desk.png" alt="" style="height:42px"><span>Lab</span></a>
+<a class="on" aria-current="true" href="../en/projects.html"><img src="../assets/retro/computer-s.png" alt="" style="height:54px"><span>Projects</span></a>
+<a href="../en/about.html"><img src="../assets/retro/portrait.png" alt="" style="height:54px"><span>About me</span></a>
+<a href="../en/experience.html"><img src="../assets/retro/cabinet-s.png" alt="" style="height:54px"><span>Experience</span></a>
+<a href="../en/skills.html"><img src="../assets/retro/books-s.png" alt="" style="height:38px"><span>Skills</span></a>
+<a href="../en/contact.html"><img src="../assets/retro/letter-s.png" alt="" style="height:36px"><span>Contact</span></a>
+</nav>
+<main class="paper">
+<p class="crumb"><a href="../en/projects.html">Projects</a> / Portside</p><h1>Portside</h1><p class="sub">A terminal chat written in C</p><hr>
+<div class="row"><div><p>I wanted to learn socket programming, so I wrote a chat server and its client. The server handles up to 64 people on a single thread with <code>select()</code>, and it uses no external libraries.<sup>(1)</sup></p><div class="crt"><pre>$ <b>./bin/client</b>
+Welcome to the server!
+Enter username: <b>ana</b>
+Username accepted!
+*** manuel joined the chat ***
+manuel: hi, Ana
+&gt; <b>/msg manuel hi</b>
+Private message sent to: manuel
+&gt; </pre></div></div><div class="n"><p><b>(1)</b> I made it to learn: messages aren’t encrypted and there are no passwords, so don’t open it to the internet.</p><p><b>Built with</b><br>C, POSIX sockets and Bash<br><b>Runs on</b><br>Linux and macOS<br><a href="https://github.com/manursutil/Portside">Code on GitHub</a></p></div></div>
+<div class="row"><div><h2>Commands</h2><table><tr><th>Command</th><th>What it does</th></tr><tr><td><code>/users</code></td><td>Shows who is connected</td></tr><tr><td><code>/name</code></td><td>Changes your name</td></tr><tr><td><code>/msg</code></td><td>Sends a private message</td></tr><tr><td><code>/quit</code></td><td>Closes the connection</td></tr></table></div></div>
+<div class="row"><div><h2>What I learned</h2><p>TCP sends a stream of bytes without separating messages. One message can arrive split in two, or two can arrive together. The server keeps what it receives from each person until it has a full line.</p><p>Sending has a similar problem: the system may accept only part of a message. The server keeps sending the rest, and it stays up if someone disconnects halfway.</p></div></div>
+<hr><div class="foot"><p>Next: <a href="../en/deploykit.html">DeployKit</a></p><p><a href="../en/index.html">Back to the lab</a></p></div>
+</main>
+</div></div>
+</body>
+</html>
